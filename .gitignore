@@ -1,0 +1,5 @@
+*.dat
+*.bak
+log_*.txt
+historico_*.txt
+*.exe
